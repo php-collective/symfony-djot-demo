@@ -134,6 +134,8 @@ Normal content here.
 
 [Click me](javascript:alert('XSS'))
 
+`<b>Raw HTML</b>`{=html}
+
 More normal content.
 DJOT;
 
