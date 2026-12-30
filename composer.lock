@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "php-collective/djot",
-            "version": "0.1.20",
+            "version": "0.1.39",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-collective/djot-php.git",
-                "reference": "41bdb80492bf26075fb91b65c9e37ab2417c68a1"
+                "reference": "9cf983f7182b5e0c22f2b97f50eb224c90008e2a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-collective/djot-php/zipball/41bdb80492bf26075fb91b65c9e37ab2417c68a1",
-                "reference": "41bdb80492bf26075fb91b65c9e37ab2417c68a1",
+                "url": "https://api.github.com/repos/php-collective/djot-php/zipball/9cf983f7182b5e0c22f2b97f50eb224c90008e2a",
+                "reference": "9cf983f7182b5e0c22f2b97f50eb224c90008e2a",
                 "shasum": ""
             },
             "require": {
@@ -25,12 +25,17 @@
             },
             "require-dev": {
                 "nikic/php-fuzzer": "^0.0.11",
-                "php-collective/code-sniffer": "dev-master",
+                "php-collective/code-sniffer": "^0.6.8",
                 "phpstan/phpstan": "^2.1.32",
                 "phpunit/phpunit": "^11.0 || ^12.0 || ^13.0"
             },
+            "suggest": {
+                "ext-iconv": "Reads HTML that declares a charset other than UTF-8 or ISO-8859-1 in HtmlToDjot.",
+                "ext-intl": "Recommended for heading-ID transliteration: enables ICU romanization of non-Latin scripts (e.g. CJK, Arabic). Without it, a baked map covers Latin/Cyrillic/Greek/punctuation identically and other scripts fall back to generated `s-N` ids."
+            },
             "bin": [
-                "bin/djot"
+                "bin/djot",
+                "bin/djot-watch"
             ],
             "type": "library",
             "autoload": {
@@ -49,6 +54,7 @@
                 }
             ],
             "description": "A PHP parser for Djot, a modern light markup language",
+            "homepage": "https://php-collective.github.io/djot-php/",
             "keywords": [
                 "djot",
                 "markdown",
@@ -57,7 +63,7 @@
             ],
             "support": {
                 "issues": "https://github.com/php-collective/djot-php/issues",
-                "source": "https://github.com/php-collective/djot-php/tree/0.1.20"
+                "source": "https://github.com/php-collective/djot-php/tree/0.1.39"
             },
             "funding": [
                 {
@@ -65,7 +71,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-25T16:45:14+00:00"
+            "time": "2026-12-30T20:33:19+00:00"
         },
         {
             "name": "php-collective/symfony-djot",
@@ -73,24 +79,24 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-collective/symfony-djot.git",
-                "reference": "74f783a9f360ae1101fb158407f62809fd3a193d"
+                "reference": "cefc280f27e97ad0a0df59fb97215a7590b5d66d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-collective/symfony-djot/zipball/74f783a9f360ae1101fb158407f62809fd3a193d",
-                "reference": "74f783a9f360ae1101fb158407f62809fd3a193d",
+                "url": "https://api.github.com/repos/php-collective/symfony-djot/zipball/cefc280f27e97ad0a0df59fb97215a7590b5d66d",
+                "reference": "cefc280f27e97ad0a0df59fb97215a7590b5d66d",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.2",
-                "php-collective/djot": "^0.1",
+                "php-collective/djot": "^0.1.24",
                 "symfony/form": "^6.4 || ^7.0 || ^8.0",
                 "symfony/framework-bundle": "^6.4 || ^7.0 || ^8.0",
                 "symfony/twig-bundle": "^6.4 || ^7.0 || ^8.0",
                 "symfony/validator": "^6.4 || ^7.0 || ^8.0"
             },
             "require-dev": {
-                "php-collective/coding-standard": "^1.0",
+                "php-collective/code-sniffer": "dev-master",
                 "phpstan/phpstan": "^2.0",
                 "phpunit/phpunit": "^11.5 || ^12.5 || ^13.0",
                 "symfony/phpunit-bridge": "^6.4 || ^7.0 || ^8.0"
@@ -113,7 +119,7 @@
                 }
             ],
             "description": "Symfony bundle integration for php-collective/djot",
-            "homepage": "https://github.com/php-collective/symfony-djot",
+            "homepage": "https://php-collective.github.io/symfony-djot/",
             "keywords": [
                 "bundle",
                 "djot",
@@ -126,7 +132,7 @@
                 "issues": "https://github.com/php-collective/symfony-djot/issues",
                 "source": "https://github.com/php-collective/symfony-djot/tree/master"
             },
-            "time": "2026-03-27T06:41:11+00:00"
+            "time": "2026-11-11T01:57:12+00:00"
         },
         {
             "name": "psr/cache",
